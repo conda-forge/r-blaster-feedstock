@@ -3,7 +3,7 @@
 
 package:
   name: r-blaster
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7ade641835f6f6c2bdaae8ea2be7f6ff1ccfe91dfb44c203936755e3308f008f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
